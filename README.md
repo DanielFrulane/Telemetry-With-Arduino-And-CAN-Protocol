@@ -1,5 +1,8 @@
 # Telemetry With Arduino And CAN Protocol
 
+## About
+This project represents some of the work I've done as a member of a competitor team for the Shell Eco-Marathon Americas, developed between 2021 and 2023. I later uploaded it to this repository in an effort to showcase part of my journey in engineering. The remainder of this README's structure and the repository contents have been preserved as they were presented in the original project.
+
 ## Motivation
 ### Problem
 This project proposed a model for an adaptive telemetry system which was implemented in a student's group of electric & smart vehicle engineering, as a solution for an integrated communication system that should be:
